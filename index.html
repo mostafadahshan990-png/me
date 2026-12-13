@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMINA | صالون تجميل ومركز ليزر</title>
+<meta name="description" content="LUMINA — صالون تجميل ومركز ليزر: إزالة شعر بالليزر، هيدرا فيشل، صبغة وعلاج شعر، مكياج، وباقات عرايس. احجزي معادك دلوقتي.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232a0e1a'/%3E%3Ctext x='50' y='70' font-size='60' font-family='Arial' font-weight='900' fill='%23d9a441' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="scrollProgress"></div>
+
+<!-- Header -->
+<header class="site-header" id="header">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><span class="logo-mark">L</span><span class="logo-text" dir="ltr">LUMINA<small>BEAUTY & LASER</small></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#booking">الحجز</a>
+      <a href="#results">النتائج</a><a href="#packages">العروض</a><a href="#gallery">الجاليري</a><a href="#faq">الأسئلة</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#booking"><i class="fa-solid fa-calendar-check"></i> احجزي معادك</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="القائمة" aria-expanded="false" aria-controls="mobileMenu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#booking">الحجز</a>
+    <a href="#results">النتائج</a><a href="#packages">العروض</a><a href="#gallery">الجاليري</a><a href="#faq">الأسئلة</a>
+    <a href="#booking" class="btn btn-primary btn-block"><i class="fa-solid fa-calendar-check"></i> احجزي معادك</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-glow g1"></div><div class="hero-glow g2"></div>
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="eyebrow reveal"><i class="fa-solid fa-wand-magic-sparkles"></i> عرض الليزر: خصم حتى 35% لفترة محدودة</span>
+      <h1 class="reveal">بشرتك تستاهل<br><span class="gold-text">تلمع من أول جلسة</span></h1>
+      <p class="reveal">صالون ومركز ليزر متكامل: إزالة شعر بالليزر بأحدث الأجهزة، هيدرا فيشل، عناية بالشعر والبشرة، ومكياج احترافي — بأيدي خبيرات وبأسعار لا تُنافس.</p>
+      <div class="hero-actions reveal">
+        <a href="#booking" class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-check"></i> احجزي جلستك دلوقتي</a>
+        <a href="#services" class="btn btn-ghost btn-lg">شوفي الخدمات والأسعار</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div><strong><span class="counter" data-count="8000">0</span>+</strong><small>عميلة سعيدة</small></div>
+        <div><strong><span class="counter" data-count="12">0</span></strong><small>سنة خبرة</small></div>
+        <div><strong><span class="counter" data-count="40">0</span>+</strong><small>خدمة تجميل</small></div>
+        <div><strong><span class="counter" data-count="98">0</span>%</strong><small>نسبة رضا العملاء</small></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1000&q=80&auto=format&fit=crop" alt="صالون لومينا للتجميل">
+      <div class="hero-card card-1"><span class="hc-icon"><i class="fa-solid fa-bolt"></i></span><div><strong>ليزر كامل الجسم</strong><small>يبدأ من 899 ج.م</small></div></div>
+      <div class="hero-card card-2"><span class="hc-icon gold"><i class="fa-solid fa-star"></i></span><div><strong>تقييم 4.9</strong><small>من +2,300 عميلة</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee"><div class="marquee-track">
+  <span>ليزر إزالة شعر ✦ هيدرا فيشل ✦ صبغة وبروتين ✦ مكياج عرايس ✦ تنظيف بشرة ✦ مانيكير وباديكير ✦ </span>
+  <span>ليزر إزالة شعر ✦ هيدرا فيشل ✦ صبغة وبروتين ✦ مكياج عرايس ✦ تنظيف بشرة ✦ مانيكير وباديكير ✦ </span>
+</div></div>
+
+<!-- Services (rendered by JS from SERVICES array) -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head reveal"><span class="section-tag">خدماتنا وأسعارنا</span><h2>اختاري خدمتك <span class="gold-text-dark">واحجزي في ثانية</span></h2><p>أسعار شفافة بدون مفاجآت — والسعر النهائي بيظهر لك في الحجز تحت.</p></div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- Before / After -->
+<section class="section section-alt" id="results">
+  <div class="container ba-grid">
+    <div class="reveal">
+      <span class="section-tag">النتائج تتكلم</span>
+      <h2>حرّكي المؤشر وشوفي <span class="gold-text-dark">الفرق بنفسك</span></h2>
+      <p class="ba-text">نتائج جلسات الليزر والعناية بالبشرة بتظهر من أول جلسات. اسحبي المؤشر على الصورة وقارني قبل وبعد.</p>
+      <ul class="ba-points">
+        <li><i class="fa-solid fa-circle-check"></i> أجهزة ليزر حديثة تناسب كل أنواع البشرة</li>
+        <li><i class="fa-solid fa-circle-check"></i> بروتوكول آمن ومُعقّم بالكامل</li>
+        <li><i class="fa-solid fa-circle-check"></i> خطة جلسات مخصصة لكل عميلة</li>
+      </ul>
+      <a href="#booking" class="btn btn-dark"><i class="fa-solid fa-calendar-check"></i> ابدئي رحلة النضارة</a>
+      <small class="ba-note">* صورة توضيحية — هتلاقي نتائج حقيقية موثقة داخل المركز</small>
+    </div>
+    <div class="ba-box reveal" id="baBox" dir="ltr" style="--pos:50%">
+      <img class="ba-before" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1000&q=80&auto=format&fit=crop" alt="قبل الجلسة">
+      <img class="ba-after" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1000&q=80&auto=format&fit=crop" alt="بعد الجلسة">
+      <span class="ba-label label-before">قبل</span><span class="ba-label label-after">بعد</span>
+      <span class="ba-handle"><i class="fa-solid fa-left-right"></i></span>
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section class="section section-dark" id="booking">
+  <div class="container">
+    <div class="section-head reveal"><span class="section-tag light">الحجز الفوري</span><h2>احجزي معادك <span class="gold-text">في 30 ثانية</span></h2><p>اختاري الخدمة والجلسات والمعاد — والسعر النهائي ووفّرتي كام بيظهروا لك مباشرة.</p></div>
+    <div class="booking-card reveal">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <label>الخدمة</label><select id="bkService"></select>
+        <div class="form-row">
+          <div><label>عدد الجلسات</label><select id="bkSessions"><option value="1">جلسة واحدة</option><option value="3">3 جلسات — خصم 10%</option><option value="6">6 جلسات — خصم 20%</option></select></div>
+          <div><label>التاريخ</label><input type="date" id="bkDate"></div>
+        </div>
+        <label>اختاري الوقت المناسب</label><div class="time-slots" id="timeSlots"></div>
+        <label>الاسم بالكامل *</label><input type="text" id="bkName" placeholder="اسمك إيه؟" autocomplete="name">
+        <label>رقم الواتساب *</label><input type="tel" id="bkPhone" placeholder="01xxxxxxxxx" autocomplete="tel">
+        <label>ملاحظات (اختياري)</label><textarea id="bkNotes" rows="2" placeholder="أي تفاصيل حابة تقوليها لنا؟"></textarea>
+        <button type="submit" class="btn btn-whatsapp btn-block btn-lg"><i class="fa-brands fa-whatsapp"></i> تأكيد الحجز على واتساب</button>
+      </form>
+      <aside class="booking-summary">
+        <span class="sum-tag"><i class="fa-brands fa-whatsapp"></i> ملخص الحجز</span>
+        <h3 id="sumName">—</h3>
+        <div class="sum-rows">
+          <div><span>عدد الجلسات</span><strong id="sumSessions">1</strong></div>
+          <div><span>المدة التقريبية</span><strong id="sumDuration">—</strong></div>
+          <div><span>قبل الخصم</span><del id="sumOld">—</del></div>
+          <div class="sum-save"><span>وفّرتي</span><strong id="sumSaving">—</strong></div>
+        </div>
+        <div class="sum-total"><small>الإجمالي</small><strong id="sumPrice">0 ج.م</strong></div>
+        <ul class="sum-points">
+          <li><i class="fa-solid fa-circle-check"></i> الدفع عند الحضور — كاش أو فودافون كاش</li>
+          <li><i class="fa-solid fa-circle-check"></i> إلغاء أو تأجيل مجاني قبل المعاد بـ 3 ساعات</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Packages -->
+<section class="section" id="packages">
+  <div class="container">
+    <div class="section-head reveal"><span class="section-tag">عروض خاصة</span><h2>باقات <span class="gold-text-dark">توفّر كتير</span></h2></div>
+    <div class="packages-grid">
+      <article class="pack-card reveal">
+        <span class="pack-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span><h3>الباقة الملكية للنضارة</h3>
+        <div class="pack-price"><strong>1,499</strong> ج.م <del>2,100 ج.م</del></div>
+        <ul><li>جلسة هيدرا فيشل كاملة</li><li>تنظيف بشرة عميق</li><li>ماسك نضارة ذهبي</li></ul>
+        <button class="btn btn-dark btn-block pack-btn" data-pack="hydra">احجزي الباقة</button>
+      </article>
+      <article class="pack-card featured reveal">
+        <span class="pack-badge">الأكثر طلباً</span>
+        <span class="pack-icon"><i class="fa-solid fa-bolt"></i></span><h3>باقة الليزر الكاملة ×6</h3>
+        <div class="pack-price"><strong>7,999</strong> ج.م <del>11,400 ج.م</del></div>
+        <ul><li>إزالة شعر الجسم بالكامل — 6 جلسات</li><li>متابعة مجانية مع الخبيرة</li><li>كريم مهدئ هدية</li></ul>
+        <button class="btn btn-primary btn-block pack-btn" data-pack="laser-full">احجزي الباقة</button>
+      </article>
+      <article class="pack-card reveal">
+        <span class="pack-icon"><i class="fa-solid fa-crown"></i></span><h3>باقة العروسة الشاملة</h3>
+        <div class="pack-price"><strong>3,499</strong> ج.م <del>5,000 ج.م</del></div>
+        <ul><li>مكياج عروس كامل + تسريحة</li><li>تنظيف بشرة قبل الفرح بأسبوع</li><li>مانيكير وباديكير للعروس</li></ul>
+        <button class="btn btn-dark btn-block pack-btn" data-pack="bridal">احجزي الباقة</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery (rendered by JS) -->
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head reveal"><span class="section-tag">من داخل المركز</span><h2>جاليري <span class="gold-text-dark">لومينا</span></h2></div>
+    <div class="filters reveal">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="laser">ليزر وبشرة</button>
+      <button class="filter-btn" data-filter="hair">شعر</button>
+      <button class="filter-btn" data-filter="makeup">مكياج وأظافر</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span class="section-tag">آراء عميلاتنا</span><h2>قالوا عن <span class="gold-text-dark">لومينا</span></h2></div>
+    <div class="reviews-grid">
+      <article class="review-card reveal"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><p>«عملت 3 جلسات ليزر والنتيجة فوق الوصف. نضافة وتعقيم وذوق راقي في التعامل.»</p><div class="review-user"><span class="avatar rose">ن س</span><div><strong>نورا سمير</strong><small>باقة الليزر الكاملة</small></div></div></article>
+      <article class="review-card reveal"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><p>«الهيدرا فيشل خلّى بشرتي تنور قبل فرحي بأسبوع. تجربة فاخرة من أول لحظة.»</p><div class="review-user"><span class="avatar gold">ف ع</span><div><strong>فاطمة عادل</strong><small>باقة العروسة</small></div></div></article>
+      <article class="review-card reveal"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><p>«صبغت شعري وعملت علاج عندهم والنتيجة تحفة. الأسعار واضحة من الأول مفيش مفاجآت.»</p><div class="review-user"><span class="avatar plum">م خ</span><div><strong>مريم خالد</strong><small>صبغة وعلاج شعر</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-alt" id="faq">
+  <div class="container narrow">
+    <div class="section-head reveal"><span class="section-tag">أسئلة شائعة</span><h2>كل اللي محتاجة <span class="gold-text-dark">تعرفيه</span></h2></div>
+    <div class="faq-item reveal"><button class="faq-q">الليزر مؤلم؟ <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>الليزر الحديث عندنا بيشتغل بنظام تبريد قوي، فالإحساس بيكون لسعة بسيطة جداً ومحتملة. والجلسة الأولى بنبدأ بإعدادات مريحة لحد ما تتعودي.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">كام جلسة أحتاجها لنتيجة كاملة؟ <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>عادة من 4 إلى 6 جلسات بفاصل 4–6 أسابيع بنلاحظ تقليل الشعر بنسبة تصل لـ 90%. الخبيرة بتحدد خطتك المناسبة في أول زيارة مجانية.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">ينفع ألغي أو أغيّر معادي؟ <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>أكيد، التأجيل أو الإلغاء مجاني تماماً لو بلغتينا قبل المعاد بـ 3 ساعات على الأقل من خلال الواتساب.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">الدفع بيكون إزاي؟ <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>الدفع عند الحضور بالكاش أو فودافون كاش. وبالنسبة للباقات ممكن التقسيط على دفعتين.</p></div></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo footer-logo"><span class="logo-mark">L</span><span class="logo-text" dir="ltr">LUMINA<small>BEAUTY & LASER</small></span></a>
+      <p>صالون ومركز ليزر متكامل — جمالك أمانة عندنا، من أول جلسة لحد يومك الكبير.</p>
+      <div class="socials"><a href="#" aria-label="إنستجرام"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="تيك توك"><i class="fa-brands fa-tiktok"></i></a></div>
+    </div>
+    <div><h4>روابط سريعة</h4><a href="#services">الخدمات</a><a href="#booking">الحجز</a><a href="#packages">العروض</a><a href="#gallery">الجاليري</a></div>
+    <div><h4>خدماتنا</h4><a href="#services">إزالة الشعر بالليزر</a><a href="#services">هيدرا فيشل</a><a href="#services">صبغة وعلاج شعر</a><a href="#services">مكياج وأظافر</a></div>
+    <div>
+      <h4>تواصلي معنا</h4>
+      <!-- EDIT: Address / hours -->
+      <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/201507077787" target="_blank" rel="noopener" dir="ltr">01507077787</a></p>
+      <p><i class="fa-solid fa-phone"></i> <a href="tel:+201507077787" dir="ltr">01507077787</a></p>
+      <p><i class="fa-solid fa-location-dot"></i> القاهرة، مصر — خدمة أونلاين للحجز</p>
+      <p><i class="fa-solid fa-clock"></i> يومياً 10 صباحاً – 10 مساءً</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> LUMINA Beauty & Laser — جميع الحقوق محفوظة.</div>
+</footer>
+
+<a class="whatsapp-float" target="_blank" rel="noopener" aria-label="واتساب" href="https://wa.me/201507077787?text=مرحباً%20لومينا%D8%8C%20عايزة%20أحجز%20معاد."><i class="fa-brands fa-whatsapp"></i></a>
+<button id="toTop" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="toasts" id="toasts"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
